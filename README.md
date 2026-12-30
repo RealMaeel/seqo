@@ -1,5 +1,12 @@
 # SEQO — Simple EQ Overlay
 
+> [!IMPORTANT]
+> **SEQO is no longer maintained.** Version 3.0.1 is the last release. There will be no more updates or fixes, and this repository is archived (read-only), so issues and discussions are closed to new posts.
+>
+> You can still download 3.0.1 from the [Releases](https://github.com/RealMaeel/seqo/releases) page and use it, but parts of it may stop working as the game changes. The shared community data is no longer rebuilt, so those numbers will not change. If you turned sharing on, you can turn it off in ⚙ Settings → 📊 Community data.
+>
+> The code is under the [MIT license](LICENSE), so you are welcome to fork it. Thank you to everyone who used SEQO.
+
 **A log-powered companion overlay for EverQuest Legends on Windows 11.**
 
 SEQO reads the log file the game already writes and turns it into the stuff you actually want while playing. A live DPS meter. Loot tracking with real drop rates from your own kills. A needs list for the zone you're standing in. Camp timers it learns from your kills instead of a spreadsheet. Your Slayer and unlock progress straight from the game's own export files. And an experimental Class tab that builds gear and buff recommendations for your trio from the game's own data, not guesses. There's a lookup tab, a world map that routes you, alerts for the things you'd miss while staring at the fight, and everything syncs between your computers.
